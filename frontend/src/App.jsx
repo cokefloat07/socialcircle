@@ -188,7 +188,7 @@ export default function App() {
   const handleAddNode = async (e) => {
     e.preventDefault();
     setFormMsg({ type: "", text: "" });
-    if (!newNode.id || !newNode.name || !newNode.role || !newNode.organization) {
+    if (!newNode.name || !newNode.role || !newNode.organization) {
       setFormMsg({ type: "error", text: "Please fill in all fields." });
       return;
     }
